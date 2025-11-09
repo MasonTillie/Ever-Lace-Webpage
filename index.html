@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ever Lace — About</title>
+
+  <!-- Script/cursive font for the site title -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <nav class="header-left" aria-label="Primary navigation">
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-box"><span class="hamburger-inner"></span></span>
+        </button>
+
+        <ul class="nav-list" id="navList">
+          <li class="contact-dropdown">
+            <button id="contactBtn" class="contact-btn" aria-haspopup="true" aria-expanded="false" aria-controls="contactMenu">
+              Contact ▾
+            </button>
+
+            <div class="contact-menu" id="contactMenu" role="menu" aria-hidden="true">
+              <a role="menuitem" href="tel:+19413027386" class="contact-item" data-type="phone">Phone: 9413027386</a>
+              <a role="menuitem" href="mailto:Lea.Kinsey@icloud.com" class="contact-item" data-type="email">Email: Lea.Kinsey@icloud.com</a>
+              <a role="menuitem" href="https://www.instagram.com/everxlace" class="contact-item" data-type="instagram" target="_blank" rel="noopener noreferrer">Instagram: @everxlace</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="logo-center">
+        <a href="#" class="logo-link" aria-label="Ever Lace home">
+          <img id="siteLogo" src="images/logo.PNG" alt="Ever Lace logo">
+        </a>
+      </div>
+
+      <!-- header-right intentionally removed -->
+    </div>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">Close</button>
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="mobile-link">Contact</a></li>
+        <li class="mobile-contact-items">
+          <a href="tel:+19413027386" class="mobile-contact">Phone: 9413027386</a>
+          <a href="mailto:Lea.Kinsey@icloud.com" class="mobile-contact">Email: Lea.Kinsey@icloud.com</a>
+          <a href="https://www.instagram.com/everxlace" class="mobile-contact" target="_blank" rel="noopener noreferrer">Instagram: @everxlace</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container main" id="main" role="main">
+    <article class="content">
+      <h1 class="page-title">Ever Lace</h1>
+
+      <!-- Top gallery row (3 images) -->
+      <section class="gallery-top" aria-label="Top gallery">
+        <figure class="gallery-item">
+          <img src="images/goldpic.PNG" alt="Jewelry care" loading="lazy">
+          <figcaption>Jewelry care</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/leaphoto.JPEG" alt="In-store fitting" loading="lazy">
+          <figcaption>In-store fitting</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/aboutgold.JPEG" alt="About gold" loading="lazy">
+          <figcaption>About gold</figcaption>
+        </figure>
+      </section>
+
+      <!-- Centered About block between top images and calendar -->
+      <div class="about-block" aria-label="About me">
+        <p>
+          Hi there! I'm Lea — the creative mind behind Ever Lace. We specialize in the art of permanent jewelry. My journey into this world began two years ago with my first piece, and since then I’ve been dedicated to creating timeless, delicate chains that become part of your story. At Ever Lace, jewelry is more than an accessory — it’s an everlasting moment. Thank you for joining me on this adventure; let’s create something truly unforgettable together.
+        </p>
+      </div>
+
+      <!-- Large calendar image below to show events clearly -->
+      <section class="calendar-section" aria-label="Events calendar">
+        <figure class="calendar-item">
+          <img src="images/calendar.JPEG" alt="Events calendar" loading="lazy">
+          <figcaption>Events &amp; availability</figcaption>
+        </figure>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner footer-simple">
+      <div class="footer-center">
+        <small>© 2025 Ever Lace</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image preview modal -->
+  <div class="modal" id="imageModal" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="modal-close" id="modalClose" aria-label="Close preview">×</button>
+    <img class="modal-img" id="modalImg" src="" alt="">
+    <div class="modal-caption" id="modalCaption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
